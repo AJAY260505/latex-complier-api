@@ -1,0 +1,22 @@
+\documentclass{article} % Defines the document class as an article
+
+% Preamble (optional):
+% \usepackage{amsmath} % Example of including a package for mathematical equations
+% \title{My First LaTeX Document} % Example of defining a title
+% \author{John Doe} % Example of defining an author
+% \date{\today} % Example of setting the date to the current date
+
+\begin{document}
+
+% \maketitle % Uncomment if you defined a title, author, and date in the preamble
+
+\section{Introduction} % Creates a section heading
+This is a simple LaTeX document. You can type your text here.
+
+\subsection{Basic Formatting} % Creates a subsection heading
+You can use \textbf{bold text}, \textit{italic text}, and \underline{underlined text}.
+
+\section{Conclusion}
+This concludes the simple LaTeX example.
+
+\end{document}
